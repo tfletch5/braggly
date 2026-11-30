@@ -8,16 +8,19 @@ export const metadata: Metadata = {
 
 const engagements = [
   {
+    id: "digital-growth-partnership",
     title: "Digital Growth Partnership",
     description: "An ongoing partnership to attract the right customers, convert more opportunities, and improve your marketing performance.",
     services: ["Digital marketing and content strategy", "SEO and local visibility", "Lead generation and conversion optimization", "Performance reporting and ongoing improvement"],
   },
   {
+    id: "websites-and-software",
     title: "Website & Software Solutions",
     description: "Digital experiences and custom technology built around how your business operates and grows.",
     services: ["Website design and development", "Landing pages and conversion improvements", "Custom web and mobile applications", "Integrations and digital product development"],
   },
   {
+    id: "automation-and-business-systems",
     title: "Automation & Business Systems",
     description: "Connect your tools and streamline the work between first contact and loyal customer.",
     services: ["CRM and lead capture workflows", "Email and SMS follow-up", "Scheduling and customer engagement", "Practical AI and workflow automation"],
@@ -42,7 +45,7 @@ export default function PricingPage() {
         </div>
         <div className="grid gap-8 lg:grid-cols-3">
           {engagements.map((item) => (
-            <article key={item.title} className="rounded-2xl border border-[var(--border)] bg-white p-8 shadow-sm">
+            <article id={item.id} key={item.id} className="scroll-mt-32 rounded-2xl border border-[var(--border)] bg-white p-8 shadow-sm">
               <h3 className="mb-4 text-2xl font-bold">{item.title}</h3>
               <p className="mb-6 text-[var(--text-secondary)]">{item.description}</p>
               <ul className="mb-8 space-y-3 text-sm">{item.services.map((service) => <li key={service} className="flex gap-2"><span aria-hidden="true" className="text-[#0F52BA]">✓</span>{service}</li>)}</ul>
