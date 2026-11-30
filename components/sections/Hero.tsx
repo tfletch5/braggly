@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Sparkles } from "lucide-react";
 
@@ -23,8 +22,8 @@ export default function Hero() {
 
           {/* Subheadline */}
           <p className="mb-8 text-lg text-white/90 sm:text-xl lg:text-2xl">
-            Attract more customers, capture more inquiries, nurture relationships,
-            and recover missed opportunities with marketing, automation, and custom software.
+            Braggly helps restaurants and local service businesses bring in more customers and keep them coming back.
+            We build websites that capture leads, manage email campaigns, and set up follow-up so inquiries don’t slip through.
           </p>
 
           {/* CTA Buttons */}
