@@ -1,7 +1,7 @@
 const stages = [
   { title: "Attract", description: "Reach the right customers through digital marketing, content, social media, and search." },
   { title: "Capture", description: "Turn interest into inquiries, bookings, and sales with effective websites, landing pages, and conversion flows." },
-  { title: "Nurture", description: "Build relationships and follow up consistently with email, SMS, CRM workflows, and intelligent automation." },
+  { title: "Nurture", description: "We help you collect customer emails and send newsletters, weekly specials, event announcements, and offers." },
   { title: "Recover", description: "Reconnect with missed inquiries, abandoned opportunities, and customers who are ready to return." },
 ];
 
