@@ -4,19 +4,15 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 
 const footerLinks = {
-  services: [
-    { name: "Social Media Automation", href: "/services#social-media" },
-    { name: "AI Content Generation", href: "/services#content-generation" },
-    { name: "Email Marketing", href: "/services#email-marketing" },
-    { name: "SEO Optimization", href: "/services#seo" },
-    { name: "Chatbot Development", href: "/services#chatbot" },
-    { name: "Business Automation", href: "/services#business-automation" },
+  engagements: [
+    { name: "Digital Growth Partnership", href: "/pricing#digital-growth-partnership" },
+    { name: "Website & Software Solutions", href: "/pricing#websites-and-software" },
+    { name: "Automation & Business Systems", href: "/pricing#automation-and-business-systems" },
   ],
   company: [
     { name: "About Us", href: "/about" },
     { name: "Blog", href: "/blog" },
     { name: "Contact", href: "/contact" },
-    { name: "Pricing", href: "/pricing" },
   ],
   legal: [
     { name: "Privacy Policy", href: "/privacy" },
@@ -63,13 +59,13 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Services Links */}
+          {/* Engagement Links */}
           <div>
             <h3 className="text-sm font-semibold text-[var(--text-primary)] mb-4">
-              Services
+              Ways to Work With Us
             </h3>
             <ul className="space-y-3">
-              {footerLinks.services.map((link) => (
+              {footerLinks.engagements.map((link) => (
                 <li key={link.name}>
                   <Link
                     href={link.href}
@@ -124,7 +120,7 @@ export default function Footer() {
               Stay Updated
             </h3>
             <p className="text-sm text-[var(--text-secondary)] mb-4">
-              Get AI marketing tips and insights delivered to your inbox weekly.
+              Get practical tips on attracting customers, capturing inquiries, following up, and recovering missed opportunities.
             </p>
             <form
               className="flex flex-col gap-2"
